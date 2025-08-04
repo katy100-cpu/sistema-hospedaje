@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSPEDAJE LA POSADA </title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            margin: 0;
+            color: #222;
+        }
+        .navbar-top {
+            background: rgba(255,255,255,0.95);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 0.5em 2em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 2em;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #2a5298;
+            text-shadow: 1px 1px 0 #fff;
+        }
+        .main-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 1.5em;
+        }
+        .main-nav a {
+            text-decoration: none;
+            color: #2a5298;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 0.5em 1em;
+            border-radius: 25px;
+            transition: background 0.2s, color 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 0.5em;
+        }
+        .main-nav a.active,
+        .main-nav a:hover {
+            background: linear-gradient(90deg, #2a5298 0%, #1e3c72 100%);
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(42,82,152,0.12);
+        }
+        .hero {
+            background: linear-gradient(120deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding-bottom: 3em;
+        }
+        .hero-content {
+            max-width: 600px;
+            margin: 2em auto 0 auto;
+            background: rgba(255,255,255,0.12);
+            border-radius: 18px;
+            padding: 2em;
+            box-shadow: 0 4px 24px rgba(42,82,152,0.09);
+            text-align: center;
+        }
+        .hero-content h2 {
+            font-size: 2em;
+            margin-bottom: 1em;
+            font-weight: 600;
+        }
+        .search-form {
+            display: grid;
+            gap: 1em;
+        }
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .input-group label {
+            font-weight: 500;
+            margin-bottom: 0.3em;
+        }
+        .input-group input,
+        .input-group select {
+            padding: 0.6em 1em;
+            border-radius: 8px;
+            border: none;
+            font-size: 1em;
+            width: 100%;
+            box-shadow: 0 1px 4px rgba(42,82,152,0.07);
+        }
+        .btn-search {
+            background: linear-gradient(90deg, #2a5298 0%, #1e3c72 100%);
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            padding: 0.8em 2em;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(42,82,152,0.12);
+            transition: background 0.2s;
+        }
+        .btn-search:hover {
+            background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+        }
+        .info-section, .feature-section {
+            max-width: 800px;
+            margin: 2em auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(42,82,152,0.07);
+            padding: 2em;
+            text-align: center;
+        }
+        footer {
+            background: #2a5298;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 1em;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="navbar-top">
+            <h1 class="logo">HOSPEDAJE LA POSADA </h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#habitaciones" class="active"><i class="fas fa-bed"></i> Habitaciones</a></li>
+                    <li><a href="#servicios"><i class="fas fa-concierge-bell"></i> Servicios</a></li>
+                    <li><a href="#reservas"><i class="fas fa-calendar-check"></i> Reservas</a></li>
+                    <li><a href="#eventos"><i class="fas fa-glass-cheers"></i> Eventos</a></li>
+                    <li><a href="#restaurante"><i class="fas fa-utensils"></i> Restaurante</a></li>
+                    <li><a href="#spa"><i class="fas fa-spa"></i> Spa</a></li>
+                    <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="#explorar"><i class="fas fa-map-marked-alt"></i> Explorar</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-content">
+            <h2>Encontrá las mejores ofertas en hospedaje</h2>
+            <form action="#" class="search-form">
+                <div class="input-group">
+                    <label for="destino">¿A dónde querés ir?</label>
+                    <input type="text" id="destino" placeholder="Ingresá un destino o nombre de hotel">
+                </div>
+                <div class="input-group">
+                    <label for="entrada">Entrada</label>
+                    <input type="date" id="entrada" value="2025-08-01">
+                </div>
+                <div class="input-group">
+                    <label for="salida">Salida</label>
+                    <input type="date" id="salida" value="2025-08-05">
+                </div>
+                <div class="input-group">
+                    <label for="huespedes">Huéspedes</label>
+                    <select id="huespedes">
+                        <option>1 habitación, 2 huéspedes</option>
+                        <option>1 habitación, 1 huésped</option>
+                        <option>2 habitaciones, 3 huéspedes</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search">Buscar</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <p>Compará cientos de sitios de viajes en una sola búsqueda</p>
+        </section>
+
+        <section class="feature-section">
+            <h2>Encontrá los mejores hoteles en las ciudades más buscadas</h2>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Azángaro Lodging System. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
